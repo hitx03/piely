@@ -1,0 +1,99 @@
+/**
+ * Design Tokens - piely.io
+ * Based on the front-end specification
+ */
+
+:root {
+  /* Typography - Font Families */
+  --font-primary: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-monospace: 'Roboto Mono', monospace;
+
+  /* Typography - Font Sizes */
+  --font-size-h1: 18px;
+  --font-size-h2: 16px;
+  --font-size-body: 15px;
+  --font-size-caption: 13px;
+  --font-size-timestamp: 12px;
+  --font-size-label: 11px;
+
+  /* Typography - Font Weights */
+  --font-weight-normal: 400;
+  --font-weight-bold: 700;
+
+  /* Typography - Line Heights */
+  --line-height-h1: 24px;
+  --line-height-h2: 22px;
+  --line-height-body: 22px;
+  --line-height-caption: 18px;
+  --line-height-timestamp: 16px;
+
+  /* Colors - Primary Palette */
+  --color-black: #000000;
+  --color-orange: #FF8533;
+  --color-blue: #4A9FD8;
+  --color-peach: #F5E6D8;
+  --color-white: #FFFFFF;
+
+  /* Colors - Gray Scale */
+  --color-gray-light: #E8E8E8;
+  --color-gray-medium: #DDDDDD;
+  --color-gray-secondary: #999999;
+  --color-gray-tertiary: #CCCCCC;
+  --color-gray-hover: #F8F8F8;
+
+  /* Colors - Semantic */
+  --color-text-primary: var(--color-black);
+  --color-text-secondary: var(--color-gray-secondary);
+  --color-text-tertiary: var(--color-gray-tertiary);
+  --color-bg-primary: var(--color-white);
+  --color-bg-secondary: var(--color-peach);
+  --color-bg-hover: var(--color-gray-hover);
+  --color-border: var(--color-gray-light);
+  --color-border-secondary: var(--color-gray-medium);
+  --color-action-primary: var(--color-orange);
+  --color-action-secondary: var(--color-blue);
+
+  /* Spacing Scale */
+  --spacing-xs: 8px;
+  --spacing-sm: 12px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+
+  /* Border Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-full: 50%;
+
+  /* Shadows */
+  --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.08);
+  --shadow-elevated: 0 4px 16px rgba(0, 0, 0, 0.12);
+
+  /* Layout */
+  --sidebar-width: 320px;
+  --chat-list-item-height: 60px;
+  --search-bar-height: 40px;
+  --icon-button-size: 40px;
+
+  /* Component-specific */
+  --button-primary-padding: 10px 20px;
+  --button-secondary-padding: 8px 16px;
+  --chat-list-padding: 12px 16px;
+
+  /* Icon Sizes */
+  --icon-sm: 16px;
+  --icon-md: 20px;
+  --icon-lg: 24px;
+
+  /* Animation Durations */
+  --duration-fast: 120ms;
+  --duration-normal: 180ms;
+  --duration-slow: 220ms;
+  --duration-pulse: 800ms;
+
+  /* Animation Easings */
+  --easing-in: ease-in;
+  --easing-out: ease-out;
+  --easing-in-out: ease-in-out;
+}
