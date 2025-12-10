@@ -1,9 +1,36 @@
+# Dependencies
 node_modules/
+
+# Next.js
 .next/
+out/
+
+# Build artifacts
+storybook-static/
 dist/
-.turbo/
-.pnpm-debug.log
+coverage/
+playwright-report/
+test-results/
+
+# Env files
 .env
 .env.local
 .env.*.local
-coverage/
+.envrc
+
+# Tooling
+.vercel/
+.turbo/
+.npm/
+.pnp.*
+
+# Prisma & databases
+src/prisma/dev.db
+*.sqlite
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
